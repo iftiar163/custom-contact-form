@@ -1,0 +1,31 @@
+/**
+ * admin.css — MyForm admin editor styles
+ * Loaded only on myform edit screens (see admin-enqueue.php)
+ */
+
+/* ── Remove the default WP post editor layout shift ── */
+#postdivrich,
+#postdiv {
+    display: none; /* we don't use the default editor */
+}
+
+/* ── Meta box textareas ── */
+#myform_html,
+#myform_css {
+    border-radius: 4px;
+    resize: vertical; /* allow vertical resize only */
+    tab-size: 2;
+}
+
+/* ── Shortcode input ── */
+#myform_shortcode_display {
+    cursor: text;
+    user-select: all; /* click to select all */
+}
+
+/* ── Subtle separator between description and textarea ── */
+#myform_html_meta_box .inside > p.description,
+#myform_css_meta_box .inside > p.description {
+    margin-bottom: 8px;
+    font-style: italic;
+}
